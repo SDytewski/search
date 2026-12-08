@@ -26,3 +26,6 @@ import { MovieListPage } from '../pages/movie-list.page';
     ).toBeVisible();
   });
   
+
+
+  
